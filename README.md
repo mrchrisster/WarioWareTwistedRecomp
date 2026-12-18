@@ -14,6 +14,8 @@
 Static recompilation of **WarioWare: Twisted!** for **Meta Quest 3 / 3S (OpenXR VR)**, Windows, and Android, with native motion controls for the cartridge's built-in gyroscope and stereoscopic **3D Layered Depth Mode**.
 
 The game ROM and Nintendo GBA BIOS are **not included**. You must provide your own legally obtained dumps.
+You can find a video of it here:
+[UNFLATVR](https://unflatvr.com/game/quest/warioware-twisted-recomp-mrchrisster/)
 
 ## Meta Quest 3 / 3S (OpenXR VR)
 
